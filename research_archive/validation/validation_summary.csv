@@ -1,0 +1,4 @@
+Strategy,Trade Count,Missing Returns,Invalid Entry Prices,Invalid Exit Prices,Negative Holding Days,Holding >365 Days,Duplicate Trades
+MACD,793,0,0,0,0,0,0
+Mean Reversion,980,0,0,0,0,0,0
+Bollinger Breakout,726,0,0,0,0,0,0

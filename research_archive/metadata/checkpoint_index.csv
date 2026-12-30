@@ -1,0 +1,16 @@
+File,Size KB
+distributions\extreme_trades.csv,7.53125
+distributions\profit_loss_concentration.csv,0.6904296875
+distributions\strategy_distributions.csv,1.73046875
+metadata\research_manifest.csv,1.4208984375
+metadata\research_manifest.json,1.736328125
+statistics\commodity_direction_summary.csv,14.1201171875
+statistics\commodity_strategy_summary.csv,7.236328125
+statistics\strategy_direction_summary.csv,3.0947265625
+statistics\strategy_summary.csv,1.7119140625
+trades\all_strategy_trades.csv,285.490234375
+trades\bollinger_breakout_trades.csv,97.7431640625
+trades\macd_trades.csv,80.6416015625
+trades\mean_reversion_trades.csv,124.3583984375
+validation\extreme_trade_path_validation.csv,8.138671875
+validation\validation_summary.csv,0.220703125

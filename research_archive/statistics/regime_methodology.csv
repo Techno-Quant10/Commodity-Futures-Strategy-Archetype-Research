@@ -1,0 +1,19 @@
+Item,Specification
+Universe,"Gold, Silver, Copper, Crude Oil, Natural Gas"
+Yahoo Symbols,"GC=F, SI=F, HG=F, CL=F, NG=F"
+Regime assignment,Frozen trade Entry Date
+Information cutoff,Previous available trading day (t-1)
+Trend indicator,Distance from 200-day SMA
+Trend threshold,> +5% = UPTREND; < -5% = DOWNTREND
+Momentum indicator,20-day trailing return
+Momentum threshold,> +5% = positive; < -5% = negative
+Volatility indicator,20-day annualized realized volatility
+Volatility benchmark,Causal expanding median
+High-vol threshold,>125% of causal median = HIGH
+Low-vol threshold,<75% of causal median = LOW
+Combined market state,Trend State × Volatility State
+Causal implementation,All explanatory variables shifted one trading observation
+Strategy rerun,NO
+Parameter optimization,NO
+Trade returns modified,NO
+Negative crude price handling,Preserved in raw data; invalid return observations remain NaN

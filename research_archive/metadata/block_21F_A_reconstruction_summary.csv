@@ -1,0 +1,12 @@
+Metric,Value
+Commodities,5
+Tickers,"GC=F, SI=F, HG=F, CL=F, NG=F"
+Total Daily Observations,32662
+Common Sample Start,2000-08-30
+Common Sample End,2026-09-04
+Frozen Trade Count,2499
+Raw Data Modified,False
+Strategies Rerun,False
+Parameters Optimized,False
+Negative Prices Preserved,True
+Custom Roll Reconstruction,False

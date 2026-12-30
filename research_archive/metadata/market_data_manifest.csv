@@ -1,0 +1,6 @@
+Commodity,Yahoo Ticker,Data Provider,Download Start,Download End,Actual Start,Actual End,Rows,Retrieval Timestamp,Adjusted Prices Used,Continuous Futures,Custom Roll Reconstruction,Negative Prices Preserved
+GOLD,GC=F,Yahoo Finance / yfinance,2000-01-01,2026-09-06,2000-08-30,2026-09-04,6528,2026-09-05 13:10:46,False,True,False,True
+SILVER,SI=F,Yahoo Finance / yfinance,2000-01-01,2026-09-06,2000-08-30,2026-09-04,6530,2026-09-05 13:10:46,False,True,False,True
+COPPER,HG=F,Yahoo Finance / yfinance,2000-01-01,2026-09-06,2000-08-30,2026-09-04,6533,2026-09-05 13:10:46,False,True,False,True
+CRUDE_OIL,CL=F,Yahoo Finance / yfinance,2000-01-01,2026-09-06,2000-08-23,2026-09-04,6537,2026-09-05 13:10:46,False,True,False,True
+NATURAL_GAS,NG=F,Yahoo Finance / yfinance,2000-01-01,2026-09-06,2000-08-30,2026-09-04,6534,2026-09-05 13:10:46,False,True,False,True

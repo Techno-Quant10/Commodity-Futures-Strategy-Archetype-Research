@@ -1,0 +1,77 @@
+Check,Status,Details
+All CSV files readable,PASS,"Readable=79, Unreadable=0"
+No empty CSV files,PASS,Empty CSV files=0
+Required archive files present,PASS,Missing=0
+Master trade count,PASS,"Expected=2,499 | Found=2,499"
+Master trade schema,PASS,All required columns present
+Master duplicate rows,PASS,Duplicates=0
+Master duplicate Trade IDs,PASS,Duplicate Trade IDs=0
+Master missing returns,PASS,Missing returns=0
+No negative holding periods,PASS,Negative=0
+No holding period >365 days,PASS,>365 days=0
+MACD Trend Following master count,PASS,Expected=793 | Found=793
+Mean Reversion master count,PASS,Expected=980 | Found=980
+Bollinger Breakout master count,PASS,Expected=726 | Found=726
+Strategy counts reconcile to master,PASS,793 + 980 + 726 = 2499
+MACD Trend Following file count,PASS,Expected=793 | Found=793
+MACD Trend Following file/master reconciliation,PASS,File=793 | Master subset=793
+Mean Reversion file count,PASS,Expected=980 | Found=980
+Mean Reversion file/master reconciliation,PASS,File=980 | Master subset=980
+Bollinger Breakout file count,PASS,Expected=726 | Found=726
+Bollinger Breakout file/master reconciliation,PASS,File=726 | Master subset=726
+Five standardized commodities present,PASS,"Found=['COPPER', 'CRUDE_OIL', 'GOLD', 'NATURAL_GAS', 'SILVER']"
+Commodity trade counts sum to master,PASS,Total=2499
+GOLD raw OHLCV schema,PASS,Required fields present
+GOLD valid dates,PASS,Invalid dates=0
+GOLD duplicate dates,PASS,Duplicate dates=0
+GOLD missing OHLCV cells,PASS,Missing cells=0
+SILVER raw OHLCV schema,PASS,Required fields present
+SILVER valid dates,PASS,Invalid dates=0
+SILVER duplicate dates,PASS,Duplicate dates=0
+SILVER missing OHLCV cells,PASS,Missing cells=0
+COPPER raw OHLCV schema,PASS,Required fields present
+COPPER valid dates,PASS,Invalid dates=0
+COPPER duplicate dates,PASS,Duplicate dates=0
+COPPER missing OHLCV cells,PASS,Missing cells=0
+CRUDE_OIL raw OHLCV schema,PASS,Required fields present
+CRUDE_OIL valid dates,PASS,Invalid dates=0
+CRUDE_OIL duplicate dates,PASS,Duplicate dates=0
+CRUDE_OIL missing OHLCV cells,PASS,Missing cells=0
+NATURAL_GAS raw OHLCV schema,PASS,Required fields present
+NATURAL_GAS valid dates,PASS,Invalid dates=0
+NATURAL_GAS duplicate dates,PASS,Duplicate dates=0
+NATURAL_GAS missing OHLCV cells,PASS,Missing cells=0
+Market datasets cover expected common endpoint,PASS,Expected through 2026-09-04
+Crude negative-price event retained,PASS,Non-positive Close observations=1
+Causal regime feature row count,PASS,"Expected=32,662 | Found=32,662"
+Causal regime schema,PASS,Required fields present
+Seven market states represented,PASS,Unique states=7
+Regime trade-level count,PASS,"Master=2,499 | Regime=2,499"
+Regime returns unchanged,PASS,Maximum absolute return difference=3.552713678800501e-15
+Major output: Cross-strategy matrix,PASS,15 rows × 26 columns
+Major output: Strategy rankings,PASS,15 rows × 29 columns
+Major output: Commodity rankings,PASS,15 rows × 28 columns
+Major output: Directional analysis,PASS,30 rows × 27 columns
+Major output: Long-short edge,PASS,15 rows × 10 columns
+Major output: Overall strategy comparison,PASS,3 rows × 25 columns
+Major output: Expectancy matrix,PASS,5 rows × 4 columns
+Major output: Profit factor matrix,PASS,5 rows × 4 columns
+Major output: Win rate matrix,PASS,5 rows × 4 columns
+Major output: Median return matrix,PASS,5 rows × 4 columns
+Major output: Holding period matrix,PASS,5 rows × 4 columns
+Major output: Statistical significance,PASS,15 rows × 25 columns
+Major output: Long-short statistical difference,PASS,15 rows × 11 columns
+Major output: Tail dependence,PASS,15 rows × 41 columns
+Major output: Tail robustness,PASS,15 rows × 12 columns
+Major output: Temporal stability,PASS,15 rows × 11 columns
+Major output: Temporal period performance,PASS,75 rows × 18 columns
+Major output: Regime market-state performance,PASS,105 rows × 15 columns
+Major output: Conditional state analysis,PASS,240 rows × 20 columns
+Major output: Conditional robustness,PASS,57 rows × 11 columns
+Major output: Economic decomposition,PASS,119 rows × 31 columns
+Major output: Directional decomposition,PASS,209 rows × 19 columns
+Major output: P&L contribution,PASS,105 rows × 12 columns
+Major output: Tail contribution,PASS,119 rows × 12 columns
+Major output: Extreme trade validation,PASS,30 rows × 22 columns
+Original validation summary readable,PASS,3 strategy validation records
+Research manifest JSON valid,PASS,Successfully parsed

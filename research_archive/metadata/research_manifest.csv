@@ -1,0 +1,23 @@
+Field,Value
+Research Name,International Commodity Futures Strategy Archetype Analysis
+Checkpoint Created,2026-09-05 12:46:09
+Universe,"[""GOLD"", ""SILVER"", ""COPPER"", ""CRUDE_OIL"", ""NATURAL_GAS""]"
+Yahoo Symbols,"{""GOLD"": ""GC=F"", ""SILVER"": ""SI=F"", ""COPPER"": ""HG=F"", ""CRUDE_OIL"": ""CL=F"", ""NATURAL_GAS"": ""NG=F""}"
+Strategies,"[""MACD Trend Following"", ""Mean Reversion"", ""Bollinger Breakout""]"
+Trade Counts,"{""MACD Trend Following"": 793, ""Mean Reversion"": 980, ""Bollinger Breakout"": 726, ""Total"": 2499}"
+Sample Start,2000-08-25
+Sample End,2026-09-02
+Execution,"Signal on day t, execution at next day's Open"
+Position Handling,No reversal until existing position exits
+Mean Reversion Hurst,Causal rolling Hurst; 252-day window; max lag 100
+Mean Reversion Z Score,20-day lookback; long < -2; short > +2
+MACD,12/26/9 MACD; structural 20-day trailing exit
+Bollinger,20-day SMA ± 2 standard deviations; 200-day SMA trend filter; 10-day structural trailing exit
+QC,Positive execution prices; holding period <=365 days; no duplicate trades
+Winsorization,False
+Return Caps,False
+Parameter Optimization,False
+Transaction Costs Applied,False
+Slippage Applied,False
+Data Treatment,Raw observations retained; non-positive execution prices excluded from strategy execution
+Continuous Futures Note,Yahoo Finance continuous futures representations were used; no custom contract-roll reconstruction was performed

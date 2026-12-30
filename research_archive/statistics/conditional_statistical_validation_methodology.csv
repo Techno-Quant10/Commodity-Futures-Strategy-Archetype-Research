@@ -1,0 +1,16 @@
+Parameter,Value
+Frozen Trade Count,2499
+Bootstrap Iterations,10000
+Random Seed,42
+Minimum State Sample,20
+Minimum Comparison Sample,20
+Trim Level 1,5%
+Trim Level 2,10%
+FDR Alpha,0.05
+State Comparison,State mean vs unconditional commodity × strategy baseline
+Best-Worst Test,Welch two-sample t-test
+Directional Test,Welch long-vs-short t-test
+Regime Timing,Entry at t uses regime information through t-1
+Strategy Rerun,FALSE
+Parameter Optimization,FALSE
+Trade Modification,FALSE

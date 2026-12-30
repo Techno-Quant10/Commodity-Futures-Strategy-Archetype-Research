@@ -1,0 +1,15 @@
+Parameter,Value
+Frozen Trade Count,2499
+Input Dataset,regime_trade_level_data.csv
+Minimum State Sample,20
+Trim Level 1,5%
+Trim Level 2,10%
+Primary Decomposition,Commodity × Strategy × Market State
+Directional Decomposition,Commodity × Strategy × Market State × Position
+P&L Contribution,Market-State contribution to strategy P&L
+Tail Analysis,Winner / loser tail concentration
+Return Modification,FALSE
+Winsorization,FALSE
+Return Cap,FALSE
+Parameter Optimization,FALSE
+Strategy Rerun,FALSE
