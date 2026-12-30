@@ -1153,8 +1153,8 @@ print(trades["Ticker"].value_counts())   # expect 510 / 513 / 487 / 470 / 519
 
 1. Clone the repository and create a Python environment.
 2. Install dependencies: `pip install -r requirements.txt`.
-3. **Reproduce the figures only (fastest):** open the visualization notebook and run all cells. It reads from the frozen archive and does not rerun strategies.
-4. **Reproduce the full pipeline:** run the research notebooks in order (data acquisition and validation, strategy engine and trade generation, then statistical analysis).
+3. **Reproduce the figures only (fastest):** open the visualization notebook and run all cells. It reads from `research_archive/` and does not rerun strategies. Raw prices are not included, so Figure 1 downloads them from Yahoo Finance. New charts are saved in `research_archive/visualizations/`.
+4. **Reproduce the full pipeline:** run `Commodity Backtesting.ipynb` from top to bottom (data acquisition and validation, strategy engine and trade generation, then statistical analysis). It saves everything in a new `commodity_strategy_research/` folder next to the notebook, so the frozen archive is not changed.
 5. Compare outputs with the integrity checklist above.
 
 **Important.** Re-downloading Yahoo Finance data may not reproduce the archive exactly, because the provider can revise or re-adjust continuous series. The frozen archive is the reference for all reported numbers. Bootstrap results depend on the fixed seed (42).

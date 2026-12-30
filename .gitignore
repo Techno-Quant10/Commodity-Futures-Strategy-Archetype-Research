@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Files created by running the notebooks
+research_archive/visualizations/
+notebooks/commodity_strategy_research/
